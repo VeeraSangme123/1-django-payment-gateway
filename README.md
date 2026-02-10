@@ -16,7 +16,7 @@ Frontend: HTML + JavaScript (Fetch API)
 
 ## Setup Steps
 1️⃣ Clone the Repository
-git clone <YOUR_GITHUB_REPO_URL>
+git clone <https://github.com/VeeraSangme123/1-django-payment-gateway.git>
 cd payment_gateway
 
 2️⃣ Create & Activate Virtual Environment
@@ -192,3 +192,4 @@ Screenshots demonstrating key flows are available in the `screenshots/` director
 ## Conclusion
 
 This project demonstrates a robust backend payment flow with real-world considerations such as idempotency, concurrency handling, transactional consistency, and clean API design, closely resembling how real payment gateways operate.
+
