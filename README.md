@@ -14,6 +14,24 @@ Database: PostgreSQL
 Database Access: Raw SQL (No ORM)
 Frontend: HTML + JavaScript (Fetch API)
 
+## Setup Steps
+1️⃣ Clone the Repository
+git clone <YOUR_GITHUB_REPO_URL>
+cd payment_gateway
+
+2️⃣ Create & Activate Virtual Environment
+python -m venv venv
+
+Windows
+venv\Scripts\activate
+
+Mac / Linux
+source venv/bin/activate
+
+3️⃣ Install Dependencies
+pip install -r requirements.txt
+
+
 ##  Project Structure
 payment_gateway/
 │
@@ -172,4 +190,5 @@ Screenshots demonstrating key flows are available in the `screenshots/` director
 
 
 ## Conclusion
+
 This project demonstrates a robust backend payment flow with real-world considerations such as idempotency, concurrency handling, transactional consistency, and clean API design, closely resembling how real payment gateways operate.
